@@ -1,0 +1,2 @@
+# Pingtest
+Test your internet
